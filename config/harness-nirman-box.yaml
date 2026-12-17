@@ -1,0 +1,31 @@
+apiVersion: launchpad/v1
+kind: HarnessConfig
+org: nirman-box
+
+delivery_contract: sdd-delivery/v2
+delivery_roles:
+  engineering-gate: pe-team
+
+profiles:
+  meta-pm:
+    skills:
+      - repo: prayog-skills
+        ref: v0.5.5
+    skill_runtimes:
+      - .agents/skills
+      - .claude/skills
+
+  python-backend:
+    constitution:
+      repo: python-services-rules
+      ref: v0.5.12
+    skills:
+      - repo: prayog-skills
+        ref: v0.5.5
+    skill_runtimes:
+      - .agents/skills
+      - .claude/skills
+
+repos:
+  devbox-meta: meta-pm
+  devbox-service: python-backend

@@ -1,0 +1,41 @@
+apiVersion: launchpad/v1
+kind: GovernanceConfig
+
+org: nirman-box
+
+stack_profiles:
+  meta-pm: Programme management & ADR meta repo
+  python-backend: Python / FastAPI microservice
+
+teams:
+  - name: pm-team
+    description: Product — PRD and meta develop merges
+    privacy: closed
+  - name: pe-team
+    description: Platform engineering — delivery gates and technical review
+    privacy: closed
+  - name: backend-devs
+    description: Backend developers — Python services
+    privacy: closed
+
+repos:
+  devbox-meta:
+    stack: meta-pm
+    teams: [pm-team, pe-team]
+    visibility: private
+    description: Devbox PoC control-plane — factory config and planning docs
+  devbox-service:
+    stack: python-backend
+    teams: [backend-devs, pe-team]
+    visibility: private
+    description: Devbox PoC Python service
+
+policy:
+  default_branch: main
+  integration_branch: develop
+  require_pr_reviews: 1
+  dismiss_stale_reviews: true
+
+project_board:
+  enabled: true
+  name: "nirman-box Board"

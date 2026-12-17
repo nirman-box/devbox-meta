@@ -1,0 +1,8 @@
+apiVersion: launchpad/v1
+kind: Programme
+programme: Devbox
+programme_slug: devbox
+org: nirman-box
+meta_repo: devbox-meta
+forge:
+  provider: github

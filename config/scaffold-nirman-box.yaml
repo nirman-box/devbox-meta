@@ -1,0 +1,12 @@
+apiVersion: launchpad/v1
+kind: ScaffoldConfig
+
+org: nirman-box
+
+meta:
+  enabled: false
+  engine: cookiecutter
+
+repos:
+  devbox-service:
+    enabled: false

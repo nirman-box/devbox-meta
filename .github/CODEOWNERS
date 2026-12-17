@@ -1,0 +1,31 @@
+# Platform / meta profile — copy to <client>-meta root as CODEOWNERS
+# Replace @nirman-box/... with actual GitHub org/team names.
+
+# ── PRD and initiatives ────────────────────────────────────────────────────────
+
+# PRD files are PM + PE — product intent + architecture sign-off
+/prd/                                                @nirman-box/pm-team @nirman-box/pe-team
+
+# Work manifests — PM merges only (branch protection enforces this)
+/work/                                               @nirman-box/pm-team
+
+# ── Platform configuration ────────────────────────────────────────────────────
+
+# Harness, gitflow, org config — platform ops team
+/config/                                             @nirman-box/platform-devs
+
+# Process playbook — platform devs + PM co-own
+/playbook/                                           @nirman-box/platform-devs @nirman-box/pm-team
+
+# Wiki content
+/wiki/                                               @nirman-box/platform-devs
+
+# ── Constitution ──────────────────────────────────────────────────────────────
+
+# Rules and skills — PE guild owns the engineering constitution
+.cursor/rules/                                       @nirman-box/pe-team
+.agents/skills/                                      @nirman-box/pe-team
+
+# ── Default ───────────────────────────────────────────────────────────────────
+
+*                                                    @nirman-box/pm-team

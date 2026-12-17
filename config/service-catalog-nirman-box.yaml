@@ -1,0 +1,21 @@
+apiVersion: launchpad/v1
+kind: ServiceCatalog
+
+org: nirman-box
+
+services:
+  devbox-meta:
+    stack: meta-pm
+    description: Devbox PoC control-plane — factory config and planning docs
+    status: live
+    teams: [pm-team, pe-team]
+    links:
+      repo: https://github.com/nirman-box/devbox-meta
+
+  devbox-service:
+    stack: python-backend
+    description: Devbox PoC Python service
+    status: live
+    teams: [backend-devs, pe-team]
+    links:
+      repo: https://github.com/nirman-box/devbox-service
