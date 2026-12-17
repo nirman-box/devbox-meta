@@ -22,12 +22,12 @@ repos:
   devbox-meta:
     stack: meta-pm
     teams: [pm-team, pe-team]
-    visibility: private
+    visibility: public
     description: Devbox PoC control-plane — factory config and planning docs
   devbox-service:
     stack: python-backend
     teams: [backend-devs, pe-team]
-    visibility: private
+    visibility: public
     description: Devbox PoC Python service
 
 policy:
